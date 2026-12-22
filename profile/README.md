@@ -1,211 +1,176 @@
 <div align="center">
 
-# 🏥 Medic Sewa
+<a href="https://phroneticlabs.com">
+  <img src="https://phroneticlabs.com/og.png" alt="Phronetic Labs: We build software for work that can't afford to break." width="100%" />
+</a>
 
-### *Transforming Healthcare Through Technology*
+<br />
 
-[![GitHub followers](https://img.shields.io/github/followers/medicsewa?style=social)](https://github.com/medicsewa)
-[![GitHub stars](https://img.shields.io/github/stars/medicsewa?style=social)](https://github.com/medicsewa)
-[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+**Production systems and agentic AI for quantitative finance, healthcare and digital infrastructure.**
 
-[About](#-about) • [Features](#-features) • [Projects](#-our-projects) • [Tech Stack](#-tech-stack) • [Contributing](#-contributing)
+<br />
+
+[![Website](https://img.shields.io/badge/phroneticlabs.com-0B4FA2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://phroneticlabs.com)
+[![Email](https://img.shields.io/badge/hello@phroneticlabs.com-D0234B?style=for-the-badge)](mailto:hello@phroneticlabs.com)
+[![Location](https://img.shields.io/badge/Kathmandu_·_Est._2023-0F1B2D?style=for-the-badge&logo=googlemaps&logoColor=white)](https://phroneticlabs.com)
 
 </div>
 
 ---
 
-## 🌟 About
+## 👋 Who we are
 
-**Medic Sewa** is dedicated to revolutionizing healthcare delivery through innovative technology solutions. We build intelligent, user-friendly applications that bridge the gap between healthcare providers and patients, making quality healthcare accessible to everyone.
+Phronetic Labs is a small, cross-disciplinary team. We build the systems behind finance, healthcare and digital products, and the AI that runs on top of them. When a bug means real money or real harm, the details matter. That's the work we like.
 
-Our mission is to leverage cutting-edge AI and modern software engineering practices to create seamless healthcare experiences that save time, reduce costs, and improve patient outcomes.
+> **We own what we build, from the database to the button you click.**
+
+<div align="center">
+
+| 🏗️ **06** | ✅ **100%** |
+|:---:|:---:|
+| Platforms in production | Owned end to end |
+
+</div>
 
 ---
 
-## ✨ Features
+## 🧭 What we take on
+
+<div align="center">
+
+![Quantitative Finance](https://img.shields.io/badge/Quantitative_Finance-0B4FA2?style=flat-square)
+![Healthcare](https://img.shields.io/badge/Healthcare-0B4FA2?style=flat-square)
+![Mobile Telemetry](https://img.shields.io/badge/Mobile_Telemetry-0B4FA2?style=flat-square)
+![Digital Automation](https://img.shields.io/badge/Digital_Automation-0B4FA2?style=flat-square)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-D0234B?style=flat-square)
+
+</div>
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🏥 Hospital & Clinic Management
-- **Complete EHR/EMR System**
-- Patient registration & records
-- Appointment scheduling
-- Billing & insurance management
-- Inventory & pharmacy tracking
-- Lab results integration
+### 📈 Quantitative Finance
+**Making the market readable.** Tools that pull the few signals that matter out of the noise, for people who aren't full-time quants.
 
-</td>
-<td width="50%">
-
-### 🤖 AI-Powered Intelligence
-- **Smart Medical Assistant**
-- Clinical note summarization
-- Diagnosis support & recommendations
-- Drug interaction warnings
-- Treatment plan suggestions
-- Natural language queries
+- Fast time-series data engines
+- Volatility and risk you can see
+- Trading rules you can actually backtest
 
 </td>
-</tr>
-<tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 📅 Advanced Appointment System
-- **Seamless Scheduling**
-- Real-time availability
-- Multi-provider calendars
-- Automated reminders (SMS/Email)
-- Telemedicine integration
-- Queue management
+### 🏥 Healthcare · Telemetry
+**Software a clinic can lean on.** Scheduling, patient flow and telemetry that keep working when it's busy, and keep patient data private.
 
-</td>
-<td width="50%">
-
-### 📊 Analytics & Insights
-- **Data-Driven Decisions**
-- Patient flow analytics
-- Revenue tracking
-- Performance metrics
-- Predictive modeling
-- Custom reporting
+- Built with the privacy rules in mind
+- Real-time health telemetry
+- Dispatch that holds up under load
 
 </td>
 </tr>
 </table>
 
----
+### 🤖 Agentic AI we'd actually trust in production
 
-## 🚀 Our Projects
+AI that you can check, watch and hold to account, not a black box you just have to hope about.
 
-<div align="center">
-
-| Project | Description | Status |
-|---------|-------------|--------|
-| **🏥 MedicCore** | Comprehensive hospital management system with EHR, billing, and inventory | 🟢 Active |
-| **🤖 AI-Clinician** | AI-powered clinical decision support and note summarization | 🟡 In Development |
-| **📱 PatientPortal** | Mobile-first patient engagement and telemedicine platform | 🟢 Active |
-| **📅 SmartScheduler** | Intelligent appointment scheduling with AI optimization | 🟡 In Development |
-| **🔬 LabConnect** | Laboratory information system integration platform | 🔵 Planning |
-| **💊 PharmacyHub** | Prescription management and drug interaction checker | 🟢 Active |
-
-</div>
+| | |
+|---|---|
+| 🛠️ **Agents that get things done** | Plan, use tools and finish real tasks, with guardrails and a person in the loop where it counts. |
+| 💬 **Copilots & chat** | Assistants and document tools grounded in your data, not made up. |
+| ⚙️ **AI in the pipeline** | Reading documents, sorting and routine calls at volume, so people don't have to. |
+| 📊 **Models & forecasting** | Custom models when off-the-shelf won't cut it, checked before launch and watched after. |
 
 ---
 
-## 🛠️ Tech Stack
+## 🚀 Selected work
 
-<div align="center">
+Products we designed, shipped, and still keep running.
 
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### AI & ML
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-121212?style=for-the-badge&logo=chainlink&logoColor=white)
-
-### Infrastructure
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-</div>
+| Platform | Domain | What it does |
+|---|---|---|
+| 📊 **[ShareSarathi](https://sharesarathi.com)** | Quantitative Finance | Market data for everyday investors. Indicators, volatility and signals from trading terminals, made readable. |
+| 🏥 **[MedicSewa](https://medicsewa.com)** | Healthcare | The software behind a clinic: scheduling, patient flow and dispatch, without spreadsheets and missed calls. |
+| 💓 **[CareFlux](https://careflux.medicsewa.com)** | Mobile Telemetry | Health tracking that stays out of the way, connected to the MedicSewa care network. |
+| 📣 **[Sociqua](https://sociqua.com)** | Digital Automation | Social, handled at volume: scheduling, posting and keeping up with replies. |
+| 🏨 **[Basisthan](https://basisthan.com)** | Digital Automation | The software behind a hotel or restaurant: front desk, kitchen, bookings and billing in one place. |
+| 🛡️ **[Sentinel](https://sentinel.phroneticlabs.com)** | Developer Tools | Know when your app breaks, and why. Error tracking and uptime, used on our own products. |
 
 ---
 
-## 🎯 Key Highlights
+## 🧱 How we work
 
-```mermaid
-graph LR
-    A[👥 Patients] --> B[📱 Patient Portal]
-    C[👨‍⚕️ Doctors] --> D[🏥 MedicCore]
-    D --> E[🤖 AI Assistant]
-    E --> F[📊 Clinical Insights]
-    B --> G[📅 Appointments]
-    G --> D
-    D --> H[💊 Pharmacy]
-    D --> I[🔬 Laboratory]
-    F --> C
+<table>
+<tr>
+<td width="33%" valign="top">
+
+#### 🎯 Right beats fast
+In finance and healthcare, a wrong answer is worse than none. We'd rather a system admit it isn't sure than quietly guess.
+
+</td>
+<td width="33%" valign="top">
+
+#### ⏳ Still running later
+We build things meant to run for years, not demo well for a week.
+
+</td>
+<td width="33%" valign="top">
+
+#### 🔀 One team, many fields
+The same people work on trading models, clinic software and consumer apps. What we learn in one field helps the others.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+#### 🧩 Full-stack ownership
+Database, backend and the screen people use, built as one system, not three handoffs.
+
+</td>
+<td valign="top">
+
+#### 🌏 Domain-native
+Regulations, latency budgets, privacy rules and real users shape the code from day one.
+
+</td>
+<td valign="top">
+
+#### 🔁 We keep it running
+We don't hand it over and vanish. We watch it under real load and improve it as it grows.
+
+</td>
+</tr>
+</table>
+
+### 🗺️ From the first call to something that runs
+
+```
+  01 Figure out the problem  ──▶  02 Plan how it fits together  ──▶  03 Build it in the open  ──▶  04 Keep it running
 ```
 
 ---
 
-## 🌍 Impact
+## 🏛️ Why "Phronetic"?
 
-<div align="center">
+> *phronesis* (φρόνησις): practical wisdom.
 
-| Metric | Value |
-|--------|-------|
-| **Healthcare Facilities** | 500+ |
-| **Active Patients** | 100,000+ |
-| **Appointments Processed** | 1M+ |
-| **AI Summaries Generated** | 250,000+ |
-| **Hours Saved** | 50,000+ |
-
-</div>
-
----
-
-## 🤝 Contributing
-
-We welcome contributions from developers, healthcare professionals, and enthusiasts! Here's how you can help:
-
-1. **🍴 Fork** the repository
-2. **🔨 Create** your feature branch (`git checkout -b feature/AmazingFeature`)
-3. **✅ Commit** your changes (`git commit -m 'Add some AmazingFeature'`)
-4. **📤 Push** to the branch (`git push origin feature/AmazingFeature`)
-5. **🎉 Open** a Pull Request
-
-Please read our [Contributing Guidelines](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md) before contributing.
-
----
-
-## 📋 Requirements & Standards
-
-- ✅ **HIPAA Compliant** - All applications meet healthcare privacy standards
-- 🔒 **Security First** - End-to-end encryption, secure authentication
-- ♿ **Accessible** - WCAG 2.1 AA compliance for all user interfaces
-- 🌐 **Multilingual** - Support for multiple languages and locales
-- 📱 **Mobile Ready** - Responsive design for all devices
-
----
-
-## 📬 Contact & Support
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-contact@medicsewa.org-red?style=for-the-badge&logo=gmail)](mailto:contact@medicsewa.org)
-[![Twitter](https://img.shields.io/badge/Twitter-@medicsewa-1DA1F2?style=for-the-badge&logo=twitter)](https://twitter.com/medicsewa)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-MedicSewa-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/company/medicsewa)
-
-</div>
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+Knowing how to build something is one thing. Knowing what's worth building, and where to be careful, is the harder part. That's the part we care about.
 
 ---
 
 <div align="center">
 
-### 💙 Built with passion for better healthcare
+### Building something that has to work?
 
-**Medic Sewa** • *Serving Health, Serving Humanity*
+Tell us what you're dealing with. We'll give you an honest read on whether we can help.
 
-⭐ Star our repositories if you find them helpful!
+[![Start a project](https://img.shields.io/badge/Start_a_project-0B4FA2?style=for-the-badge)](https://phroneticlabs.com/#contact)
+[![Say hello](https://img.shields.io/badge/hello@phroneticlabs.com-D0234B?style=for-the-badge)](mailto:hello@phroneticlabs.com)
+
+<br />
+
+<sub>© 2026 Phronetic Labs Pvt. Ltd. · Kathmandu, Nepal · Est. 2023</sub>
 
 </div>
