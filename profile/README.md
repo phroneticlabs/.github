@@ -52,8 +52,8 @@ Phronetic Labs is a small, cross-disciplinary team. We build the systems behind 
 
 <a href="https://phroneticlabs.com">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
-  <img alt="phronesis, practical wisdom" src="./assets/footer-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-en-dark.svg">
+  <img alt="phronesis, practical wisdom" src="./assets/footer-en-light.svg" width="100%">
 </picture>
 </a>
 
